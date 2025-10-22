@@ -11,6 +11,6 @@ public class FormatterObjectDemo {
 
         System.out.println(sb.toString());
 
-        fmt.close(); // Always close when done
+        fmt.close(); 
     }
 }
